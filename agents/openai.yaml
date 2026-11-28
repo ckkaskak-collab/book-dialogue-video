@@ -1,0 +1,4 @@
+interface:
+  display_name: "女读者与绿皮书"
+  short_description: "制作女读者与绿皮书的讲书视频，以及用角色动作演出本期观点的横竖封面"
+  default_prompt: "用 $book-dialogue-video 把下面的两人对白做成讲书视频。"

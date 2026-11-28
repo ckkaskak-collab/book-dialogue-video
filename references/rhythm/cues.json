@@ -1,0 +1,85 @@
+{
+  "cues": [
+    {
+      "start": 0,
+      "role": "reader",
+      "rows": [
+        "*等等"
+      ]
+    },
+    {
+      "start": 0.57,
+      "role": "reader",
+      "rows": [
+        "我*对一个人好"
+      ]
+    },
+    {
+      "start": 1.535,
+      "role": "reader",
+      "rows": [
+        "难道*不应该吗？"
+      ]
+    },
+    {
+      "start": 2.655,
+      "role": "book",
+      "rows": [
+        "*应该"
+      ]
+    },
+    {
+      "start": 3.245,
+      "role": "book",
+      "rows": [
+        "但你得",
+        "先问自己*一个问题"
+      ]
+    },
+    {
+      "start": 5.15,
+      "role": "book",
+      "rows": [
+        "你是",
+        "*真的想对她好"
+      ]
+    },
+    {
+      "start": 6.645,
+      "role": "book",
+      "rows": [
+        "还是",
+        "想用好来*换她的爱？"
+      ]
+    },
+    {
+      "start": 8.485,
+      "role": "reader",
+      "rows": [
+        "这有*区别？"
+      ]
+    },
+    {
+      "start": 9.345,
+      "role": "book",
+      "rows": [
+        "*区别大了"
+      ],
+      "pose": "point"
+    },
+    {
+      "start": 10.275,
+      "role": "book",
+      "rows": [
+        "前者是*礼物"
+      ]
+    },
+    {
+      "start": 11.36,
+      "role": "book",
+      "rows": [
+        "后者是*贿赂"
+      ]
+    }
+  ]
+}
