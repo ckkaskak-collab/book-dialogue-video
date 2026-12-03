@@ -37,7 +37,7 @@ $python = "$env:LOCALAPPDATA\book-dialogue-video\py312\Scripts\python.exe"
 & $python .\scripts\voice.py book "区别大了。" .\本集\绿皮书02.wav
 ```
 
-一次输入一小段完整发言。较长段落在意思完整处拆开，逐段听校末字、重音和换气，再按剧本排成单轨，用实际发声起点对齐字幕。输出为单声道 PCM WAV。可用包内的音频与字幕时间线渲染示例视频。
+一次输入一小段完整发言。较长段落在意思完整处拆开，逐段听校末字、重音和换气，再按剧本排成单轨，用实际发声起点对齐字幕。脚本默认做 `1.15` 倍不变调提速（FFmpeg `atempo`）并紧裁首尾死静音（保留自然前气口与尾音），如需原速或微调可传入 `--speed 1.0`（或其它 0.5～2.0 倍率）及 `--no-trim`。输出为单声道 PCM WAV。可用包内的音频与字幕时间线渲染示例视频。
 
 ```powershell
 & $python .\scripts\render.py .\references\rhythm\cues.json .\节奏核对.mp4 --audio .\references\rhythm\dialogue.wav
